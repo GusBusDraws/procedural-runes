@@ -1,4 +1,4 @@
-# p5js-template
+# Procedural Runes
 This is a template for creating new p5 projects. This template is based on
 the p5 + VS Code setup as
 [published by Stef Tervelde and Raphaël de Courville](https://sableraph.notion.site/The-perfect-p5-js-VSCode-setup-for-everyday-creative-coding-414c7eb4fb524da28d53763777d427b8),

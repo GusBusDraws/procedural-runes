@@ -13,4 +13,11 @@ function keyPressed() {
       resetSketch();
     }
   }
-  
+
+function make2Darray(nRows, nCols) {
+  let arr = new Array(nRows);
+  for (let i = 0; i < arr.length; i++) {
+    arr[i] = new Array(nCols);
+  }
+  return arr;
+}
